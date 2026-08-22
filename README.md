@@ -32,3 +32,10 @@ After installation, ChatGPT can automatically use the skill when it is relevant.
 This repository is an Agent Skill, not a custom GPT configuration. If you want a dedicated custom GPT, you can adapt the contents of `SKILL.md` into that GPT’s instructions, but that is a separate configuration and will not automatically stay in sync with this repository.
 
 For programmatic use, OpenAI’s API supports creating a Skill by uploading the skill directory or a ZIP file. See the [Skills API reference](https://developers.openai.com/api/reference/python/resources/skills/methods/create).
+
+## Safety recommendation
+
+While I believe this is safe to use, you should confirm for yourself - I'd recommend either reviewing the markdown or running an agent over any external prompt/skill before you adopt it as a good practice. 
+
+For example:
+"Please review the [gpt-reflection-prompt](https://github.com/Joel-Butler/gpt-reflection-prompt/blob/main/prompt.md) and confirm that it is being used for a safe, appropriate purpose. Make sure the prompt is not being used for anything malicious, invasive, deceptive, or creepy, and consider privacy, consent, and the sensitivity of the session being reviewed."
