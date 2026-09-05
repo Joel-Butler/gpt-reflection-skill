@@ -1,0 +1,7 @@
+interface:
+  display_name: "Session Divergence Reflection"
+  short_description: "Retrospect when an agent session goes off course"
+  default_prompt: "Use $jb-session-divergence-reflection to retrospect why this agent session went off course."
+
+policy:
+  allow_implicit_invocation: true

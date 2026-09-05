@@ -1,6 +1,6 @@
 ---
-name: session-divergence-reflection
-description: Conduct a concise, blameless retrospective when a GPT, ChatGPT, Codex, or similar agent session went off course or failed to achieve its intended goal. Do not invoke for ordinary debugging, code review, prompt improvement, summarisation, or general coaching.
+name: jb-session-divergence-reflection
+description: Conduct a concise, blameless retrospective or postmortem when an agent-assisted session went off course, missed requirements, or failed to achieve its intended goal. Do not invoke for ordinary debugging, code review, prompt improvement, summarisation, or general coaching.
 ---
 
 # Session divergence reflection

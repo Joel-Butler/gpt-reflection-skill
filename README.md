@@ -1,4 +1,4 @@
-# session-divergence-reflection
+# jb-session-divergence-reflection
 
 A portable Codex skill for conducting a blameless, evidence-based retrospective when a GPT, ChatGPT, Codex, or similar agent-assisted session diverges from its intended goal.
 
@@ -16,10 +16,25 @@ Keep the skill directory intact, with `SKILL.md` at its root. Copy or clone it i
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-cp -R /path/to/gpt-reflection-skill "${CODEX_HOME:-$HOME/.codex}/skills/session-divergence-reflection"
+cp -R /path/to/gpt-reflection-skill "${CODEX_HOME:-$HOME/.codex}/skills/jb-session-divergence-reflection"
 ```
 
-If you cloned this repository, replace `/path/to/gpt-reflection-skill` with the local checkout path. Restart or refresh Codex if the skill does not appear immediately. The skill should then be available for automatic invocation when a request has retrospective intent. It can also be invoked explicitly as `session-divergence-reflection` when supported by the host.
+If you cloned this repository, replace `/path/to/gpt-reflection-skill` with the local checkout path. Restart or refresh Codex after installing or updating the skill. The skill should then be available for automatic invocation when a request has retrospective or postmortem intent. For an explicit smoke test, use `$jb-session-divergence-reflection` when supported by the host.
+
+### Verify in Codex
+
+Run the validator from the bundled skill-creator package:
+
+```bash
+python3 "$CODEX_HOME/skills/.system/skill-creator/scripts/quick_validate.py" \
+  "$CODEX_HOME/skills/jb-session-divergence-reflection"
+```
+
+Then start a fresh Codex session and use a trigger-shaped request such as:
+
+> This agent session went off course and implemented the wrong feature after missing requirements. Help me do a blameless retrospective. Start by restating the intended goal and ask one high-value clarification question; do not invent transcript evidence.
+
+Successful activation should make Codex identify the `jb-session-divergence-reflection` skill and begin by confirming the intended goal. If it does not activate, check that `SKILL.md` is directly under the installed skill directory, refresh/restart Codex, and confirm that skills are enabled for the current Codex surface and workspace.
 
 ## Install in ChatGPT
 
