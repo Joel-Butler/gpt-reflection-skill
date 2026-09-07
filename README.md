@@ -12,14 +12,26 @@ If installing a Skill is inconvenient, copy [`prompt.md`](prompt.md) and paste i
 
 ## Install as a local Codex skill
 
-Keep the skill directory intact, with `SKILL.md` at its root. Copy or clone it into the Codex skills directory:
+Keep the skill directory intact, with `SKILL.md` at its root. For a shared Git checkout, run the included installer from the repository:
 
 ```bash
-mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
-cp -R /path/to/gpt-reflection-skill "${CODEX_HOME:-$HOME/.codex}/skills/jb-session-divergence-reflection"
+./scripts/install.sh
 ```
 
-If you cloned this repository, replace `/path/to/gpt-reflection-skill` with the local checkout path. Restart or refresh Codex after installing or updating the skill. The skill should then be available for automatic invocation when a request has retrospective or postmortem intent. For an explicit smoke test, use `$jb-session-divergence-reflection` when supported by the host.
+The installer creates a symlink from `${CODEX_HOME:-$HOME/.codex}/skills/jb-session-divergence-reflection` to this Git checkout. It never overwrites an existing path. After pulling updates, refresh or restart Codex so it rereads the skill:
+
+```bash
+git pull --ff-only
+./scripts/install.sh
+```
+
+To remove only the symlink created by this checkout, run:
+
+```bash
+./scripts/uninstall.sh
+```
+
+The skill should then be available for automatic invocation when a request has retrospective or postmortem intent. For an explicit smoke test, use `$jb-session-divergence-reflection` when supported by the host.
 
 ### Verify in Codex
 
