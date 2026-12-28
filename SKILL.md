@@ -18,7 +18,7 @@ Work interactively and ask only one or two high-value questions at a time.
 3. Inspect available history, instructions, outputs, tool calls/results, and environment facts. Identify the first visible symptom, likely divergence point, and earlier contributors separately.
 4. Analyse causes across goal definition, context, instructions, agent behaviour, user–agent interaction, session design, and tools/environment. Include only relevant categories.
 5. Confirm consequential ambiguities before finalising findings.
-6. Produce a proportional retrospective and concrete prevention controls.
+6. Produce a proportional retrospective and concrete prevention controls. Where the owner wants lasting behaviour change, apply agreed controls to the authoritative agent instructions, skills and operating guidance. A reflection is a learning activity; do not post it as a PR or issue annotation. Use an ordinary reviewed documentation change when repository rules require review of the resulting guidance.
 
 If history is incomplete, say what is unavailable and avoid inventing it. If the session shows a behaviour change but not its cause, state that the underlying cause cannot be established from the evidence.
 
